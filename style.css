@@ -1,0 +1,13 @@
+body{
+    background-color: beige;
+    text-align: center;
+}
+img{
+    border: 15px burlywood solid;
+}
+h1{
+    font-weight: bold;
+    font-size: 40px;
+    color: red;
+    font-family: 'Courier New', Courier, monospace;
+}
